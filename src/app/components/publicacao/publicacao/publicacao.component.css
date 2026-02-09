@@ -1,0 +1,25 @@
+
+label {
+  color: white;
+}
+
+.formulario{
+  padding: 10px;
+}
+.msgTitulo{
+    padding-left: 10px;
+}
+/* Estilização do conteúdo central */
+.contCentral {
+  color: white;
+  padding: 20px;
+  overflow-y: visible;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  z-index: -1;
+  margin-top: 100px;
+  margin: 100px auto; /* Centraliza horizontalmente */
+  width: 70%; /* Largura relativa */
+  max-width: 1080px
+}

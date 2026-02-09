@@ -1,0 +1,98 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "administrador",
+      "dtNasc": "12/12/2000",
+      "fotoPerfil": "url",
+      "email": "admin",
+      "nomeUsuario": "admin",
+      "senha": "admin"
+    },
+    {
+      "id": "7822",
+      "nome": "neymar",
+      "dtNasc": "1212-12-12",
+      "fotoPerfil": "",
+      "email": "daniel@teste.com",
+      "nomeUsuario": "daniel",
+      "senha": "daniel01"
+    },
+    {
+      "id": "84f3",
+      "nome": "daniel",
+      "dtNasc": "2000-12-12",
+      "fotoPerfil": "https://w7.pngwing.com/pngs/792/27/png-transparent-avatar-arcade-games-fictional-character-snout-arcade-game.png",
+      "email": "daniel@admin.com",
+      "nomeUsuario": "daniel01",
+      "senha": "daniel01"
+    },
+    {
+      "id": "90c5",
+      "nome": "Gabriel Fernandes",
+      "dtNasc": "2004-03-17",
+      "fotoPerfil": "",
+      "email": "gabreu903@gmail.com",
+      "nomeUsuario": "gash",
+      "senha": "G@b123456"
+    }
+  ],
+  "publicacao": [
+    {
+      "id": "53dc",
+      "idUsuario": "84f3",
+      "legenda": "puro Sangueee",
+      "imageUrl": "https://cdn.autopapo.com.br/box/uploads/2022/09/13161829/08_upper_e_opendoor_var1_crop.png",
+      "dtPublicacao": "2024-12-05 09:37"
+    },
+    {
+      "id": "ff03",
+      "idUsuario": "84f3",
+      "legenda": "Puro sangue, assim como o sangue vivo",
+      "imageUrl": "https://img.odcdn.com.br/wp-content/uploads/2023/11/Ferrari-Purosangue.jpg",
+      "dtPublicacao": "2024-12-05 09:43"
+    },
+    {
+      "id": "d0fa",
+      "idUsuario": "84f3",
+      "legenda": "aaaaaa",
+      "imageUrl": "https://img.odcdn.com.br/wp-content/uploads/2023/11/Ferrari-Purosangue.jpg",
+      "dtPublicacao": "2024-12-05 09:58"
+    },
+    {
+      "id": "2460",
+      "idUsuario": "84f3",
+      "legenda": "ssssssss",
+      "imageUrl": "https://img.odcdn.com.br/wp-content/uploads/2023/11/Ferrari-Purosangue.jpg",
+      "dtPublicacao": "2024-12-05 09:58"
+    },
+    {
+      "id": "3db9",
+      "idUsuario": "84f3",
+      "legenda": "gggggggg",
+      "imageUrl": "https://img.odcdn.com.br/wp-content/uploads/2023/11/Ferrari-Purosangue.jpg",
+      "dtPublicacao": "2024-12-05 09:58"
+    },
+    {
+      "id": "9d57",
+      "idUsuario": "84f3",
+      "legenda": "gggggggggg",
+      "imageUrl": "https://img.odcdn.com.br/wp-content/uploads/2023/11/Ferrari-Purosangue.jpg",
+      "dtPublicacao": "2024-12-05 09:58"
+    },
+    {
+      "id": "4b71",
+      "idUsuario": "84f3",
+      "legenda": "a",
+      "imageUrl": "https://img.odcdn.com.br/wp-content/uploads/2023/11/Ferrari-Purosangue.jpg",
+      "dtPublicacao": "2024-12-05 09:58"
+    },
+    {
+      "id": "eb82",
+      "idUsuario": "84f3",
+      "legenda": "dsaasd",
+      "imageUrl": "https://img.odcdn.com.br/wp-content/uploads/2023/11/Ferrari-Purosangue.jpg",
+      "dtPublicacao": "2024-12-05 09:58"
+    }
+  ]
+}

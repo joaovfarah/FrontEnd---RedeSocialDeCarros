@@ -1,0 +1,17 @@
+  <!-- Navbar -->
+  <app-navbar></app-navbar>
+
+  <!-- Sidebar esquerda -->
+  <app-sidebar-left></app-sidebar-left>
+
+  <!-- Conteúdo Central -->
+  <div class="contCentral">
+    <div class="msgTitulo">
+      <h3 class="mb-4">
+        Areá de publicação</h3>
+    </div>
+
+    <div class="formulario">
+      <app-publicacao-add (publicacaoAdicionada) = "adicionarPublicacao($event)"></app-publicacao-add>
+    </div>
+  </div>
